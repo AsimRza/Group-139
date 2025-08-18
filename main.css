@@ -2,7 +2,7 @@ header {
   background-color: rosybrown;
   display: flex;
   justify-content: space-between;
-  padding: 16px;
+  padding: 20px;
 }
 
 header img {
